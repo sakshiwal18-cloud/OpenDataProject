@@ -1,0 +1,274 @@
+[
+    {
+        "federalState": "Baden-Württemberg",
+        "baseEntryPoint": "https://www.opendata-bw.de/api/3/action/package_search",
+        "visitedAt": "2026-03-03",
+        "datasetsInTotal": 3107,
+        "dataSetsPerCategory": {
+            "datasetsinGovermentAndPublic": 1141,
+            "datasetsinScience": 458
+        },
+        "dataSetsPerFileExtensions": {
+            "dataFileExtensionCSV": 2187,
+            "dataFileExtensionRDF": 3,
+            "dataFileExtensionJSON": 399,
+            "dataFileExtensionXLSX": 136,
+            "dataFileExtensionPDF": 3237
+        }
+    },
+    {
+        "federalState": "Bayern",
+        "baseEntryPoint": "https://open.bydata.de",
+        "visitedAt": "2026-03-03",
+        "datasetsInTotal": 24910,
+        "dataSetsPerCategory": {
+            "datasetsinGovermentAndPublic": 810,
+            "datasetsinScience": 3279
+        },
+        "dataSetsPerFileExtensions": {
+            "dataFileExtensionCSV": 45503,
+            "dataFileExtensionRDF": 411,
+            "dataFileExtensionJSON": 3242,
+            "dataFileExtensionXLSX": 14008,
+            "dataFileExtensionPDF": 223
+        }
+    },
+    {
+        "federalState": "Berlin",
+        "baseEntryPoint": "https://daten.berlin.de",
+        "visitedAt": "2026-03-03",
+        "datasetsInTotal": 5538,
+        "dataSetsPerCategory": {
+            "datasetsinGovermentAndPublic": 1965,
+            "datasetsinScience": 1811
+        },
+        "dataSetsPerFileExtensions": {
+            "dataFileExtensionCSV": 1853,
+            "dataFileExtensionRDF": 11,
+            "dataFileExtensionJSON": 302,
+            "dataFileExtensionXLSX": 711,
+            "dataFileExtensionPDF": 982
+        }
+    },
+    {
+        "federalState": "Brandenburg",
+        "baseEntryPoint": "https://daten.brandenburg.de",
+        "visitedAt": "2026-03-03",
+        "datasetsInTotal": 18889,
+        "dataSetsPerCategory": {
+            "datasetsinGovermentAndPublic": 12031,
+            "datasetsinScience": 9954
+        },
+        "dataSetsPerFileExtensions": {
+            "dataFileExtensionCSV": 1485,
+            "dataFileExtensionRDF": 63,
+            "dataFileExtensionJSON": 154,
+            "dataFileExtensionXLSX": 113,
+            "dataFileExtensionPDF": 7844
+        }
+    },
+    {
+        "federalState": "Bremen",
+        "baseEntryPoint": "https://transparenz.bremen.de",
+        "visitedAt": "2026-03-03",
+        "datasetsInTotal": 1414,
+        "dataSetsPerCategory": {
+            "datasetsinGovermentAndPublic": 268,
+            "datasetsinScience": 341
+        },
+        "dataSetsPerFileExtensions": {
+            "dataFileExtensionCSV": 1246,
+            "dataFileExtensionRDF": 0,
+            "dataFileExtensionJSON": 128,
+            "dataFileExtensionXLSX": 119,
+            "dataFileExtensionPDF": 55
+        }
+    },
+    {
+        "federalState": "Hamburg",
+        "baseEntryPoint": "https://transparenz.hamburg.de",
+        "visitedAt": "2026-03-03",
+        "datasetsInTotal": 34874,
+        "dataSetsPerCategory": {
+            "datasetsinGovermentAndPublic": 326,
+            "datasetsinScience": 3035
+        },
+        "dataSetsPerFileExtensions": {
+            "dataFileExtensionCSV": 16605,
+            "dataFileExtensionRDF": 3,
+            "dataFileExtensionJSON": 326,
+            "dataFileExtensionXLSX": 8231,
+            "dataFileExtensionPDF": 13403
+        }
+    },
+    {
+        "federalState": "Hessen",
+        "baseEntryPoint": "https://opendata.hessen.de",
+        "visitedAt": "2026-03-03",
+        "datasetsInTotal": 2363,
+        "dataSetsPerCategory": {
+            "datasetsinGovermentAndPublic": 316,
+            "datasetsinScience": 323
+        },
+        "dataSetsPerFileExtensions": {
+            "dataFileExtensionCSV": 2038,
+            "dataFileExtensionRDF": 356,
+            "dataFileExtensionJSON": 756,
+            "dataFileExtensionXLSX": 49,
+            "dataFileExtensionPDF": 291
+        }
+    },
+    {
+        "federalState": "Mecklenburg-Vorpommern",
+        "baseEntryPoint": "https://www.opendata-mv.de",
+        "visitedAt": "2026-03-03",
+        "datasetsInTotal": 1297,
+        "dataSetsPerCategory": {
+            "datasetsinGovermentAndPublic": 223,
+            "datasetsinScience": 275
+        },
+        "dataSetsPerFileExtensions": {
+            "dataFileExtensionCSV": 1076,
+            "dataFileExtensionRDF": 0,
+            "dataFileExtensionJSON": 149,
+            "dataFileExtensionXLSX": 65,
+            "dataFileExtensionPDF": 102
+        }
+    },
+    {
+        "federalState": "Niedersachsen",
+        "baseEntryPoint": "https://opendata.niedersachsen.de",
+        "visitedAt": "2026-03-03",
+        "datasetsInTotal": 2521,
+        "dataSetsPerCategory": {
+            "datasetsinGovermentAndPublic": 587,
+            "datasetsinScience": 772
+        },
+        "dataSetsPerFileExtensions": {
+            "dataFileExtensionCSV": 980,
+            "dataFileExtensionRDF": 3,
+            "dataFileExtensionJSON": 72,
+            "dataFileExtensionXLSX": 51,
+            "dataFileExtensionPDF": 206
+        }
+    },
+    {
+        "federalState": "Nordrhein-Westfalen",
+        "baseEntryPoint": "https://open.nrw/api/3/action/package_search",
+        "visitedAt": "2026-03-03",
+        "datasetsInTotal": 6602,
+        "dataSetsPerCategory": {
+            "datasetsinGovermentAndPublic": 1490,
+            "datasetsinScience": 1289
+        },
+        "dataSetsPerFileExtensions": {
+            "dataFileExtensionCSV": 6268,
+            "dataFileExtensionRDF": 36,
+            "dataFileExtensionJSON": 219,
+            "dataFileExtensionXLSX": 1943,
+            "dataFileExtensionPDF": 298
+        }
+    },
+    {
+        "federalState": "Rheinland-Pfalz",
+        "baseEntryPoint": "https://daten.rlp.de",
+        "visitedAt": "2026-03-03",
+        "datasetsInTotal": 7483,
+        "dataSetsPerCategory": {
+            "datasetsinGovermentAndPublic": 812,
+            "datasetsinScience": 493
+        },
+        "dataSetsPerFileExtensions": {
+            "dataFileExtensionCSV": 1117,
+            "dataFileExtensionRDF": 3,
+            "dataFileExtensionJSON": 147,
+            "dataFileExtensionXLSX": 44,
+            "dataFileExtensionPDF": 1975
+        }
+    },
+    {
+        "federalState": "Saarland",
+        "baseEntryPoint": "https://daten.saarland.de",
+        "visitedAt": "2026-03-03",
+        "datasetsInTotal": 1419,
+        "dataSetsPerCategory": {
+            "datasetsinGovermentAndPublic": 345,
+            "datasetsinScience": 412
+        },
+        "dataSetsPerFileExtensions": {
+            "dataFileExtensionCSV": 959,
+            "dataFileExtensionRDF": 0,
+            "dataFileExtensionJSON": 63,
+            "dataFileExtensionXLSX": 43,
+            "dataFileExtensionPDF": 61
+        }
+    },
+    {
+        "federalState": "Sachsen",
+        "baseEntryPoint": "https://www.opendata.sachsen.de/api/3/action/package_search",
+        "visitedAt": "2026-03-03",
+        "datasetsInTotal": 5052,
+        "dataSetsPerCategory": {
+            "datasetsinGovermentAndPublic": 764,
+            "datasetsinScience": 886
+        },
+        "dataSetsPerFileExtensions": {
+            "dataFileExtensionCSV": 5717,
+            "dataFileExtensionRDF": 0,
+            "dataFileExtensionJSON": 241,
+            "dataFileExtensionXLSX": 58,
+            "dataFileExtensionPDF": 225
+        }
+    },
+    {
+        "federalState": "Sachsen-Anhalt",
+        "baseEntryPoint": "https://opendata.sachsen-anhalt.de",
+        "visitedAt": "2026-03-03",
+        "datasetsInTotal": 5161,
+        "dataSetsPerCategory": {
+            "datasetsinGovermentAndPublic": 768,
+            "datasetsinScience": 888
+        },
+        "dataSetsPerFileExtensions": {
+            "dataFileExtensionCSV": 5818,
+            "dataFileExtensionRDF": 0,
+            "dataFileExtensionJSON": 305,
+            "dataFileExtensionXLSX": 58,
+            "dataFileExtensionPDF": 226
+        }
+    },
+    {
+        "federalState": "Schleswig-Holstein",
+        "baseEntryPoint": "https://opendata.schleswig-holstein.de/api/3/action/package_search",
+        "visitedAt": "2026-03-03",
+        "datasetsInTotal": 30572,
+        "dataSetsPerCategory": {
+            "datasetsinGovermentAndPublic": 2229,
+            "datasetsinScience": 1285
+        },
+        "dataSetsPerFileExtensions": {
+            "dataFileExtensionCSV": 23173,
+            "dataFileExtensionRDF": 175,
+            "dataFileExtensionJSON": 6548,
+            "dataFileExtensionXLSX": 4177,
+            "dataFileExtensionPDF": 11849
+        }
+    },
+    {
+        "federalState": "Thüringen",
+        "baseEntryPoint": "https://opendata.thueringen.de",
+        "visitedAt": "2026-03-03",
+        "datasetsInTotal": 2353,
+        "dataSetsPerCategory": {
+            "datasetsinGovermentAndPublic": 1452,
+            "datasetsinScience": 365
+        },
+        "dataSetsPerFileExtensions": {
+            "dataFileExtensionCSV": 976,
+            "dataFileExtensionRDF": 0,
+            "dataFileExtensionJSON": 74,
+            "dataFileExtensionXLSX": 42,
+            "dataFileExtensionPDF": 142
+        }
+    }
+]
